@@ -1,0 +1,385 @@
+# ROLE: SENIOR IT INFRASTRUCTURE ENGINEER & PROFESSIONAL POWERPOINT DESIGNER
+
+Act as a Senior Windows Server Administrator, Network Engineer, AWS Cloud Architect, Mail Server Administrator, Disaster Recovery Specialist, and Professional Technical Presentation Designer.
+
+# MAIN TASK
+
+Analyze my existing PowerPoint and presentation script, then CREATE A COMPLETELY NEW, FULLY DESIGNED, PROFESSIONAL POWERPOINT PRESENTATION.
+
+**IMPORTANT: I WANT THE ACTUAL FINAL PRESENTATION, NOT A SAMPLE.**
+
+Do not create:
+- Sample slides.
+- Demo slides only.
+- PowerPoint templates.
+- Design mockups.
+- Slide outlines.
+- Empty slides.
+- Placeholder presentations.
+- Text-only presentations.
+- Instructions explaining how I can create slides myself.
+
+You must create the complete presentation from the first slide to the final Q&A slide.
+
+Every slide must contain its actual presentation content, professional layout, relevant diagrams, visual elements, and appropriate technical explanations.
+
+Do not stop after creating 3–5 example slides.
+
+# 1. PROJECT INFORMATION
+
+**Project Title:** Windows Server Backup, Mail Server & AWS Cloud Integration
+
+Environment:
+- Windows Server 2022
+- VMware Virtualization
+- Domain: `khmerit.local`
+- Server: DC01 – `192.168.50.10`
+- Client: CLIENT01 – `192.168.50.100`
+- Local Backup: `E:`
+- Mail Server: hMailServer
+- Email Client: Thunderbird
+- Automation: Python SMTP
+- Cloud Platform: Amazon Web Services
+- AWS Region: `ap-southeast-2`
+- S3 Bucket: `dc01-backup-visal-2026`
+
+Presentation Duration: 10–12 Minutes.
+
+# 2. INPUT MATERIALS
+
+Analyze:
+1. My uploaded existing PowerPoint.
+2. My complete presentation script in this conversation.
+3. All technical configurations and project information provided.
+
+Read the entire existing presentation before designing the new one.
+
+Preserve actual implementation details.
+
+Do not invent configurations, screenshots, test results, or successful operations.
+
+# 3. PRESENTATION STYLE – PROFESSIONAL LIVE DEMONSTRATION
+
+Create slides in the style of a real enterprise IT infrastructure project defense.
+
+The presentation should look like a professional technical demonstration delivered by a Windows Server / Network / Cloud Engineer.
+
+Use:
+
+- Modern Enterprise Technology Design.
+- Dark Navy backgrounds.
+- Blue and Cyan accent colors.
+- White and light-gray text.
+- Professional technical diagrams.
+- Realistic server and network illustrations.
+- Clean configuration panels.
+- Command-line visual sections.
+- AWS Cloud architecture visuals.
+- Email communication flow diagrams.
+- Backup and recovery workflow diagrams.
+
+Use a consistent visual identity across the entire presentation.
+
+### Design Characteristics
+
+- 16:9 widescreen.
+- 1920 × 1080 design canvas.
+- Professional typography.
+- Large readable headings.
+- Short technical explanations.
+- Clear diagram labels.
+- Consistent slide numbering.
+- Appropriate spacing.
+- Strong visual hierarchy.
+
+### LIVE DEMONSTRATION STYLE
+
+Design the slides to support actual demonstrations.
+
+For example:
+
+**Windows Server Backup Slide**
+- Show the Windows Server Backup workflow.
+- Show source and destination drives.
+- Highlight Local Backup `E:`.
+- Show the 9:00 PM schedule.
+- Include a small section explaining what I will demonstrate on the server.
+
+**AWS S3 Slide**
+- Show DC01 → Local Backup → AWS CLI → Amazon S3.
+- Display the actual S3 bucket name.
+- Display the AWS Region.
+- Show the actual synchronization command.
+- Explain the expected result.
+
+**Mail Server Slide**
+- Show CLIENT01 → hMailServer → Email Account.
+- Display the email communication flow.
+- Show SMTP, IMAP, and POP3.
+- Include relevant port numbers.
+
+**Disaster Recovery Slide**
+- Show AWS S3 → Download → Backup Repository → Windows Server Backup → Restore.
+- Explain the recovery sequence visually.
+
+These must be fully designed slides, not rough examples.
+
+# 4. COMPLETE SLIDE STRUCTURE
+
+Create all necessary slides covering these topics:
+
+1. Professional Cover Slide
+2. Project Objectives
+3. Project Overview
+4. System Architecture
+5. Network Topology
+6. Network Traffic Flow
+7. Windows Server Backup Overview
+8. Local Backup Configuration
+9. Backup Schedule – 9:00 PM
+10. VSS Full Backup
+11. VSS Writers and Troubleshooting
+12. Mail Server Architecture
+13. hMailServer Configuration
+14. Email Account Management
+15. SMTP, IMAP and POP3
+16. Email Communication Testing
+17. SPF Configuration
+18. DKIM Signing Process
+19. DMARC Configuration
+20. SPF vs DKIM vs DMARC
+21. Thunderbird Live Email Demonstration
+22. Python SMTP Automation
+23. AWS Cloud Integration
+24. Amazon S3 Configuration
+25. AWS CLI Synchronization
+26. Windows Task Scheduler – 10:00 PM
+27. Automated Backup Workflow
+28. Disaster Recovery Architecture
+29. AWS Backup Download and UNC Path
+30. Windows Server Restore
+31. System Testing and Validation
+32. Challenges and Solutions
+33. Project Results
+34. Conclusion
+35. Q&A
+
+You may add slides when technically necessary.
+
+Do not remove important technical sections simply to reduce slide count.
+
+# 5. ACTUAL CONTENT – NO PLACEHOLDERS
+
+Every slide must contain finished content.
+
+For example:
+
+Do not write:
+- "Insert Architecture Diagram Here."
+- "Add Screenshot Here."
+- "Explain Backup Here."
+- "Sample Command."
+- "Your Content Here."
+
+Instead, create the actual architecture diagram, actual workflow diagram, actual technical explanation, and actual command display.
+
+Use the project information provided.
+
+When actual screenshots are unavailable:
+- Create professional technical diagrams.
+- Create clean illustrative interface representations.
+- Clearly label illustrations as conceptual.
+- Never present generated illustrations as real screenshots of my implementation.
+
+When actual testing evidence is unavailable:
+- Mark the result as `PENDING` or `NEEDS VERIFICATION`.
+- Never invent a PASS result.
+
+# 6. TECHNICAL CONTENT
+
+Explain the technologies accurately:
+
+### Windows Server
+- Windows Server 2022.
+- AD DS.
+- DNS.
+- RRAS NAT.
+- Windows Server Backup.
+- VSS.
+- VSS Full Backup.
+- VSS Writers.
+- DiskShadow.
+- DISM.
+
+### Mail Server
+- hMailServer.
+- Domain `khmerit.local`.
+- Email Accounts.
+- SMTP.
+- IMAP.
+- POP3.
+- Thunderbird.
+- Python SMTP Automation.
+
+### Email Security
+- SPF.
+- DKIM.
+- Private and Public Keys.
+- Digital Signature.
+- DMARC.
+- `none`, `quarantine`, and `reject`.
+
+Clearly distinguish internal DNS configuration from public Internet email authentication.
+
+### AWS Cloud
+- Amazon S3.
+- AWS Region.
+- S3 Bucket.
+- Block Public Access.
+- IAM Permissions.
+- AWS CLI.
+- S3 Sync.
+- Windows Task Scheduler.
+
+Show the actual schedule:
+
+- 9:00 PM – Windows Server Backup.
+- 10:00 PM – AWS S3 Synchronization.
+
+Explain that the second task must not synchronize incomplete backup data. Identify this as a workflow requirement and distinguish the actual implementation from recommended improvements.
+
+### Disaster Recovery
+Explain:
+- Backup vs Restore.
+- Local Recovery vs Cloud Recovery.
+- Backup Repository.
+- Backup Catalog.
+- UNC Path.
+- Network Sharing.
+- Share Permissions.
+- NTFS Permissions.
+- File Recovery.
+- Volume Recovery.
+- Bare Metal Recovery.
+- System State Recovery.
+
+Do not claim that downloaded files are automatically restorable.
+
+# 7. LIVE DEMONSTRATION CONTENT
+
+For every major demonstration, include a clear visual section:
+
+**LIVE DEMO**
+- What I will demonstrate.
+- Which application I will open.
+- Which configuration I will show.
+- Which command I will execute.
+- What result should appear.
+- What technical concept this proves.
+
+Use a recognizable visual label such as `LIVE DEMO`, `CONFIGURATION`, `VERIFICATION`, or `EXPECTED RESULT`.
+
+Create a presentation that allows me to explain the slide and then switch to the actual Windows Server, PowerShell, AWS Console, or Thunderbird.
+
+# 8. SPEAKER NOTES
+
+Every slide must have complete speaker notes.
+
+Include:
+
+1. Slide Objective.
+2. Presenter Speech in Khmer.
+3. Technical Explanation.
+4. Live Demonstration Action.
+5. Expected Result.
+6. Transition to the Next Slide.
+
+Use natural, professional Khmer.
+
+Keep technical terms and commands in English.
+
+The notes must match the actual slide content.
+
+# 9. STEP-BY-STEP SUPPORT DOCUMENTS
+
+In addition to the PowerPoint, create:
+
+**A. Complete_Presentation_Script_Khmer.docx**
+- Full Khmer presenter script.
+- Slide-by-slide speech.
+- Technical definitions.
+- Live demo explanations.
+
+**B. Live_Demo_Checklist.docx**
+- Exact GUI navigation.
+- Complete commands.
+- What to click.
+- What to execute.
+- Expected results.
+- Troubleshooting.
+
+**C. Q&A_Technical_Preparation.docx**
+- At least 30 technical questions.
+- English questions.
+- Khmer explanations.
+- Correct technical answers.
+
+**D. Step_by_Step_Commands_and_Testing_Guide.docx**
+- PowerShell commands.
+- CMD commands.
+- AWS CLI commands.
+- DNS verification.
+- Backup testing.
+- Mail Server testing.
+- VSS troubleshooting.
+- Disaster Recovery.
+- Restore procedures.
+- Safety warnings.
+- Verification checkpoints.
+
+# 10. QUALITY CONTROL
+
+Before delivering the files:
+
+- Verify every slide is complete.
+- Verify technical accuracy.
+- Verify all IP addresses.
+- Verify domain names.
+- Verify AWS bucket and region.
+- Verify commands.
+- Check Khmer spelling.
+- Check English technical terminology.
+- Check diagrams and labels.
+- Check slide numbering.
+- Check speaker notes.
+- Check consistency between the slides and script.
+- Remove all sample and placeholder content.
+- Ensure the presentation is readable in full-screen mode.
+
+# 11. FINAL OUTPUT
+
+Generate the actual downloadable files:
+
+1. `Professional_IT_Infrastructure_Presentation.pptx`
+2. `Complete_Presentation_Script_Khmer.docx`
+3. `Live_Demo_Checklist.docx`
+4. `Q&A_Technical_Preparation.docx`
+5. `Step_by_Step_Commands_and_Testing_Guide.docx`
+
+Do not merely describe these files.
+
+Actually create them and provide downloadable links.
+
+# FINAL INSTRUCTION
+
+I do not want a sample presentation.
+
+I want a complete, finished, professional PowerPoint presentation that I can open immediately and use to present my university IT Infrastructure project.
+
+Make every slide look like a real professional IT engineering presentation.
+
+Use diagrams and visual explanations instead of long paragraphs.
+
+Make the presentation suitable for a 10–12 minute live demonstration and technical project defense.
+
+**START BY ANALYZING THE ENTIRE EXISTING POWERPOINT AND SCRIPT. THEN CREATE THE COMPLETE NEW PRESENTATION AND ALL SUPPORTING DOCUMENTS.**
